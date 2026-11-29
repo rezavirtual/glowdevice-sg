@@ -426,7 +426,7 @@
     "category": "Hair Tech & Styling",
     "categorySlug": "hair-styling",
     "priceSgd": 49.89,
-    "affiliateUrl": "https://www.amazon.sg/dp/B07FSBH6XY/?tag=pettechsg-22&linkCode=ogi&th=1&psc=1",
+    "affiliateUrl": "https://www.amazon.sg/s?k=Philips%20Beauty%20Hair%20Tech%20%26%20Styling&tag=pettechsg-22&linkCode=ogi",
     "imageUrl": "https://m.media-amazon.com/images/I/613YQhPkFuL._AC_SL1426_.jpg",
     "imageFile": "b07fsbh6xy.jpg",
     "singaporeSpecs": "ThermoProtect technology, tourmaline ceramic coating, paddle-shaped bristle layout for fast natural straight styles in 5 minutes.",
@@ -459,7 +459,7 @@
     "commissionPerSaleSgd": 4.99,
     "effectiveCv": 0.085,
     "expectedYieldPer100Clicks": 42.42,
-    "inStock": true
+    "inStock": false
   },
   {
     "asin": "B0CNZFNH2G",
