@@ -47,6 +47,16 @@ export class SiteBuilder {
     // 3. Output High-End Modern Stylesheet
     this.writeStylesheet();
 
+    // 3.5. Clean stale product, category, and guide pages before generating current ones
+    const validProductFiles = new Set(productsWithReviews.map(p => `${p.slug}.html`));
+    if (fs.existsSync(this.productsDir)) {
+      fs.readdirSync(this.productsDir).forEach(f => {
+        if (f.endsWith('.html') && !validProductFiles.has(f)) {
+          fs.unlinkSync(path.join(this.productsDir, f));
+        }
+      });
+    }
+
     // 4. Generate Individual Product Review Pages
     for (const item of productsWithReviews) {
       const html = this.renderProductPage(item, productsWithReviews);
@@ -55,6 +65,14 @@ export class SiteBuilder {
 
     // 5. Generate Category Pages
     const categories = [...new Set(productsWithReviews.map(p => p.categorySlug))];
+    const validCategoryFiles = new Set(categories.map(c => `${c}.html`));
+    if (fs.existsSync(this.categoryDir)) {
+      fs.readdirSync(this.categoryDir).forEach(f => {
+        if (f.endsWith('.html') && !validCategoryFiles.has(f)) {
+          fs.unlinkSync(path.join(this.categoryDir, f));
+        }
+      });
+    }
     for (const catSlug of categories) {
       const catProducts = productsWithReviews.filter(p => p.categorySlug === catSlug);
       const html = this.renderCategoryPage(catSlug, catProducts, productsWithReviews);
@@ -63,6 +81,14 @@ export class SiteBuilder {
 
     // 5.5. Generate Singapore SEO Buyer Guides
     const guides = this.getSeoGuidesData(productsWithReviews);
+    const validGuideFiles = new Set(guides.map(g => `${g.slug}.html`));
+    if (fs.existsSync(this.guidesDir)) {
+      fs.readdirSync(this.guidesDir).forEach(f => {
+        if (f.endsWith('.html') && !validGuideFiles.has(f)) {
+          fs.unlinkSync(path.join(this.guidesDir, f));
+        }
+      });
+    }
     for (const guide of guides) {
       const html = this.renderGuidePage(guide, productsWithReviews);
       fs.writeFileSync(path.join(this.guidesDir, `${guide.slug}.html`), html, 'utf-8');
@@ -90,7 +116,7 @@ export class SiteBuilder {
         execSync(`powershell -ExecutionPolicy Bypass -File "${scriptPath}"`, { stdio: 'ignore' });
         console.log(`\x1b[32m✔ Automated deploy package synced: glowdevice-dist.zip (POSIX forward slashes enforced)\x1b[0m`);
 
-        if (process.env.NETLIFY_AUTH_TOKEN) {
+        if (process.env.NETLIFY_AUTH_TOKEN && process.env.DEPLOY_ON_BUILD === 'true') {
           try {
             const { deployToNetlify } = await import('../scripts/deploy-to-netlify.js');
             await deployToNetlify();
@@ -836,7 +862,7 @@ footer.ergo-footer {
       </a>
       <nav class="nav-menu">
         <a href="#productGrid" class="nav-link">Top Hardware</a>
-        <a href="#guides" class="nav-link">HDB Buyer Guides</a>
+        <a href="#guides" class="nav-link">Beauty Buyer Guides</a>
         <a href="./category/laser-ipl.html" class="nav-link">Sapphire IPL</a>
         <a href="./category/led-therapy.html" class="nav-link">LED Light Masks</a>
         <a href="./category/hair-styling.html" class="nav-link">Ionic Hair Tech</a>
@@ -848,7 +874,7 @@ footer.ergo-footer {
   <main>
     <section class="hero-section">
       <div class="container">
-        <span class="eyebrow-tag">Singapore Ergonomics Authority • 2026 Tested</span>
+        <span class="eyebrow-tag">Singapore Smart Beauty Authority • 2026 Tested</span>
         <h1 class="hero-title">Clinical-Grade Glow. At Home in Singapore.</h1>
         <p class="hero-subtitle">
           Dermatologist-grade personal care tech curated for Singapore tropical humidity. Sub-zero sapphire cooling IPL handsets, anti-aging red light LED masks, and 110,000 RPM anti-frizz ionic hair stylers.
@@ -905,11 +931,11 @@ footer.ergo-footer {
   <footer class="ergo-footer">
     <div class="container">
       <div class="legal-notice">
-        <strong>Affiliate & Fulfillment Notice:</strong> GlowDevice SG is an independent ergonomic research publication. All products featured are available directly on Amazon Singapore (Amazon.sg) with fast local Prime delivery and return coverage. As an Amazon Associate, GlowDevice SG earns from qualifying purchases.
+        <strong>Affiliate & Fulfillment Notice:</strong> GlowDevice SG is an independent beauty & wellness tech publication. All products featured are available directly on Amazon Singapore (Amazon.sg) with fast local Prime delivery and return coverage. As an Amazon Associate, GlowDevice SG earns from qualifying purchases.
       </div>
       <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;">
         <div>Copyright &copy; ${new Date().getFullYear()} GlowDevice SG. All rights reserved.</div>
-        <div>Singapore 230V / HDB Ergonomic Tested</div>
+        <div>Singapore 230V / Tropical Skincare Tested</div>
       </div>
     </div>
   </footer>
@@ -940,7 +966,7 @@ footer.ergo-footer {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>${product.title} — Singapore Price & Ergonomic Review (2026)</title>
+  <title>${product.title} — Singapore Price & Clinical Review (2026)</title>
   <meta name="description" content="${product.rawDescription}">
   <link rel="stylesheet" href="../assets/styles.css">
 </head>
@@ -974,7 +1000,7 @@ footer.ergo-footer {
         </p>
 
         <h3 style="font-size: 1.3rem; font-weight: 700; margin-bottom: 14px; color: var(--ergo-text-primary);">
-          Key Ergonomic Features
+          Key Clinical & Tech Features
         </h3>
         <ul style="list-style: none; margin-bottom: 30px;">
           ${product.features.map(f => `
@@ -988,6 +1014,17 @@ footer.ergo-footer {
         <h3 style="font-size: 1.3rem; font-weight: 700; margin-bottom: 14px; color: var(--ergo-text-primary);">
           Singapore Technical & Climate Specifications
         </h3>
+        ${typeof product.singaporeSpecs === 'string' ? `
+        <table class="spec-table">
+          <tbody>
+            <tr><td>Singapore Compatibility</td><td>${product.singaporeSpecs}</td></tr>
+            <tr><td>ASIN</td><td>${product.asin}</td></tr>
+            <tr><td>Brand</td><td>${product.brand}</td></tr>
+            <tr><td>Category</td><td>${product.category}</td></tr>
+            <tr><td>Fulfillment</td><td>Amazon.sg Prime</td></tr>
+          </tbody>
+        </table>
+        ` : `
         <table class="spec-table">
           <tbody>
             ${Object.entries(product.singaporeSpecs || {}).map(([key, val]) => `
@@ -998,6 +1035,7 @@ footer.ergo-footer {
             `).join('')}
           </tbody>
         </table>
+        `}
       </div>
 
       <aside>
@@ -1059,7 +1097,7 @@ footer.ergo-footer {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>${catName} Singapore — Best Ergonomics & Prices (2026)</title>
+  <title>${catName} Singapore — Best Beauty Tech & Prices (2026)</title>
   <link rel="stylesheet" href="../assets/styles.css">
 </head>
 <body>
@@ -1071,14 +1109,14 @@ footer.ergo-footer {
       </a>
       <nav class="nav-menu">
         <a href="../index.html" class="nav-link">All Hardware</a>
-        <a href="../index.html#guides" class="nav-link">HDB Guides</a>
+        <a href="../index.html#guides" class="nav-link">Beauty Guides</a>
       </nav>
     </div>
   </header>
 
   <main class="container" style="padding: 50px 24px;">
     <h1 style="font-size: 2.4rem; font-weight: 800; letter-spacing: -0.03em; margin-bottom: 8px; color: var(--ergo-text-primary);">${catName}</h1>
-    <p style="color: var(--ergo-text-secondary); font-size: 1.05rem; margin-bottom: 35px;">Tested for Singapore HDB bedroom study nooks and tropical heat. Verified Amazon.sg pricing.</p>
+    <p style="color: var(--ergo-text-secondary); font-size: 1.05rem; margin-bottom: 35px;">Tested for Singapore tropical humidity, skincare routines, and salon-free self-care. Verified Amazon.sg pricing.</p>
     <div class="product-grid">
       ${catProducts.map(p => this.renderProductCard(p, true)).join('\n')}
     </div>
@@ -1116,7 +1154,7 @@ footer.ergo-footer {
         slug: 'red-light-therapy-led-face-mask-singapore-guide',
         seoTitle: 'Red Light Therapy LED Face Masks: Dermatologist Review for Singapore Humid Climate',
         summary: 'How 630nm red collagen boosters and 470nm blue acne-fighting wavelengths treat enlarged pores, humidity breakouts, and fine lines in Singapore without greasy clinic topicals.',
-        heroProduct: products.find(p => p.asin === 'B0BBB76WYQ') || products[1],
+        heroProduct: products.find(p => p.asin === 'B09QQ8MWGT') || products[1],
         content: `
           <p>Singapore's year-round 85%+ relative humidity and constant high UV index create a unique skincare challenge: thick pore-clogging sebum and sweat combined with accelerated photo-aging from intense sunlight.</p>
           <p>Medical-grade LED masks utilize precise narrow-band wavelengths that penetrate deep into the dermis without generating thermal heat or surface friction. Clinical 630nm red light accelerates fibroblast collagen production, while 470nm blue light oxidizes Propionibacterium acnes bacteria trapped in tropical sweat glands.</p>
@@ -1132,7 +1170,7 @@ footer.ergo-footer {
         slug: 'high-speed-ionic-hair-dryers-singapore-humidity-frizz',
         seoTitle: 'High-Speed Ionic Hair Dryers vs Singapore 85% Humidity: Anti-Frizz Buyer Blueprint',
         summary: 'Stop heat-damaging your hair in Singapore\'s tropical dampness. How 110,000 RPM brushless motors and 200M negative ions dry thick Asian hair in 4 minutes flat with zero frizz.',
-        heroProduct: products.find(p => p.asin === 'B0GXYZGQ93') || products[6],
+        heroProduct: products.find(p => p.asin === 'B0HJZHFZSJ') || products[6],
         content: `
           <p>Stepping out of an air-conditioned room into Singapore\'s 32°C tropical heat causes raised hair cuticles to absorb ambient moisture instantly, turning morning blowouts into unruly frizz and flyaways within 15 minutes.</p>
           <p>Conventional 2,000W hair dryers rely on extreme baking heat (110°C+) that strips natural moisture, leaving cuticles porous and vulnerable. Modern high-speed dryers utilize 110,000 RPM brushless digital motors that propel high-velocity room-temperature air (up to 70 m/s) with 200 million negative ions per cubic centimeter.</p>
@@ -1172,7 +1210,7 @@ footer.ergo-footer {
   </header>
 
   <main class="container" style="max-width: 860px; padding: 50px 24px;">
-    <span class="eyebrow-tag">Singapore HDB Ergonomics Blueprint</span>
+    <span class="eyebrow-tag">Singapore Beauty & Wellness Tech Blueprint</span>
     <h1 style="font-size: 2.5rem; font-weight: 800; letter-spacing: -0.03em; margin: 10px 0 20px; color: var(--ergo-text-primary);">
       ${guide.seoTitle}
     </h1>

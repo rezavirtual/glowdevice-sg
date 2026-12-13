@@ -100,7 +100,7 @@ export class WeeklyMobileReporter {
 
 🎯 *EXECUTIVE ACTIONS ACTIVE*
 • 3 Singapore HDB buyer guides indexed on Netlify CDN.
-• Mobile Dashboard: https://glowdevice-sg.netlify.app/dashboard/ (PIN: 8795)`;
+• Mobile Dashboard: https://glow.auraequip.com/dashboard/ (PIN: 8795)`;
 
     digest.mobileFormattedText = mobileText;
     fs.writeFileSync(this.digestPath, JSON.stringify(digest, null, 2), 'utf-8');

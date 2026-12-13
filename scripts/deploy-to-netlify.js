@@ -34,7 +34,7 @@ let rawSiteId = (process.env.NETLIFY_SITE_ID || '').trim().replace(/['"]/g, '');
 const CANONICAL_SITES = {
   'glowdevice-sg': 'd470c7b1-d8e6-4f29-b939-38facd517897',
   'glowdevice-sg.netlify.app': 'd470c7b1-d8e6-4f29-b939-38facd517897',
-  'https://glowdevice-sg.netlify.app': 'd470c7b1-d8e6-4f29-b939-38facd517897',
+  'https://glow.auraequip.com': 'd470c7b1-d8e6-4f29-b939-38facd517897',
   'ergodesk-sg': '83fd2f83-4125-4ce7-abce-c5d9ef89320d',
   'ergodesk-sg.netlify.app': '83fd2f83-4125-4ce7-abce-c5d9ef89320d',
   'pettech-sg': 'd2f7947d-39e9-480a-b2c6-0e64e85ca96e',
@@ -101,7 +101,7 @@ export async function deployToNetlify(zipFilePath = path.join(ROOT, 'glowdevice-
             const data = JSON.parse(responseBody);
             console.log(`✔ Atomic Deploy Successful!`);
             console.log(`  • Deploy ID:   ${data.id}`);
-            console.log(`  • Live URL:    https://glowdevice-sg.netlify.app/`);
+            console.log(`  • Live URL:    https://glow.auraequip.com/`);
             console.log(`  • State:       ${data.state}`);
             resolve(data);
           } catch (e) {

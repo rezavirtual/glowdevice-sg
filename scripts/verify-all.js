@@ -54,9 +54,9 @@ assert(fs.existsSync(zipPath), 'glowdevice-dist.zip distribution package exists'
 // 3. SEO Buyer Guides & Schema
 console.log('\n[3/5] Validating Singapore SEO Buyer Guides & Rich Schema...');
 const guidesPath = path.join(distPath, 'guides');
-assert(fs.existsSync(path.join(guidesPath, 'best-compact-standing-desks-singapore-hdb.html')), 'Guide 1: Compact HDB beauty tech devices generated');
-assert(fs.existsSync(path.join(guidesPath, 'best-breathable-mesh-office-chairs-singapore-heat.html')), 'Guide 2: Breathable mesh chairs generated');
-assert(fs.existsSync(path.join(guidesPath, 'dual-monitor-arm-desk-setup-guide-singapore.html')), 'Guide 3: Dual monitor arm setup guide generated');
+assert(fs.existsSync(path.join(guidesPath, 'best-painless-ipl-hair-removal-handsets-singapore.html')), 'Guide 1: Painless sapphire IPL hair removal guide generated');
+assert(fs.existsSync(path.join(guidesPath, 'red-light-therapy-led-face-mask-singapore-guide.html')), 'Guide 2: Red light therapy LED face mask guide generated');
+assert(fs.existsSync(path.join(guidesPath, 'high-speed-ionic-hair-dryers-singapore-humidity-frizz.html')), 'Guide 3: High-speed ionic hair dryers guide generated');
 
 // 4. Mobile Dashboard
 console.log('\n[4/5] Validating Mobile Management Dashboard (/dashboard/)...');

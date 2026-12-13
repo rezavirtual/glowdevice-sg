@@ -34,7 +34,7 @@ async function verifyAllDashboards() {
     },
     {
       store: 'GlowDevice SG',
-      url: 'https://glowdevice-sg.netlify.app/dashboard/',
+      url: 'https://glow.auraequip.com/dashboard/',
       expectTitle: 'GlowDevice SG',
       expectProducts: ['GlowPro Sapphire', 'Nourished Bodynskin'],
       forbiddenTerms: ['ERGOMAKER', 'Standing Desk', 'Tractive', 'Life360'],
