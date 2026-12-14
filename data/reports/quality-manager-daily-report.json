@@ -1,5 +1,5 @@
 {
-  "auditDate": "2026-11-04T02:00:38.540Z",
+  "auditDate": "2026-12-14T03:38:23.662Z",
   "storeName": "GlowDevice-SG",
   "catalogSize": 14,
   "passedCount": 14,
@@ -9,33 +9,33 @@
   "passRate": "100.0%",
   "items": [
     {
+      "asin": "B09WG9R7MY",
+      "title": "Smart IPL Silk·Expert Pro 5 At-Home Laser Hair Removal System (IPL5157)",
+      "priceSgd": 649.73,
+      "linkOk": true,
+      "tagOk": true,
+      "imgExists": true
+    },
+    {
+      "asin": "B09QQ8MWGT",
+      "title": "Photon 7-Color LED Light Therapy & Near-Infrared Facial Rejuvenation Mask",
+      "priceSgd": 387.34,
+      "linkOk": true,
+      "tagOk": true,
+      "imgExists": true
+    },
+    {
       "asin": "B0GVSBV7V9",
       "title": "Pro 25J Triple-Pulse Sapphire Ice-Cooling IPL Laser Hair Removal Handset",
-      "priceSgd": 280.83,
+      "priceSgd": 283.86,
       "linkOk": true,
       "tagOk": true,
       "imgExists": true
     },
     {
-      "asin": "B0BBB76WYQ",
-      "title": "7-Color Medical-Grade LED Light Therapy Face & Neck Rejuvenation Mask",
-      "priceSgd": 252.75,
-      "linkOk": true,
-      "tagOk": true,
-      "imgExists": true
-    },
-    {
-      "asin": "B0BQ5W17CC",
-      "title": "Wireless Infrared & Red LED Light Therapy Skin Rejuvenation Face Mask",
-      "priceSgd": 223.28,
-      "linkOk": true,
-      "tagOk": true,
-      "imgExists": true
-    },
-    {
-      "asin": "B0DQSK8Y52",
-      "title": "Flexible Silicone Red & Blue Light Therapy Anti-Wrinkle Facial Mask",
-      "priceSgd": 185.48,
+      "asin": "B0HJZHFZSJ",
+      "title": "6-in-1 110,000 RPM High-Speed Ionic Blow Dryer & Auto-Wrap Hot Air Styler",
+      "priceSgd": 184.51,
       "linkOk": true,
       "tagOk": true,
       "imgExists": true
@@ -43,39 +43,7 @@
     {
       "asin": "B0GYR746MG",
       "title": "Sapphire Ice-Cooling Permanent IPL Laser Hair Removal Device (24J Pro)",
-      "priceSgd": 140.41,
-      "linkOk": true,
-      "tagOk": true,
-      "imgExists": true
-    },
-    {
-      "asin": "B0CSSRJCCZ",
-      "title": "Smart Sapphire Ice-Cooling Permanent IPL Epilator for Women & Men",
-      "priceSgd": 136.2,
-      "linkOk": true,
-      "tagOk": true,
-      "imgExists": true
-    },
-    {
-      "asin": "B0GXYZGQ93",
-      "title": "110,000 RPM High-Speed Ionic Hair Dryer with Intelligent Heat Control",
-      "priceSgd": 104.32,
-      "linkOk": true,
-      "tagOk": true,
-      "imgExists": true
-    },
-    {
-      "asin": "B0C8KHTD16",
-      "title": "Cordless Power Flosser 3000 with Quad Stream Water Technology",
-      "priceSgd": 98.24,
-      "linkOk": true,
-      "tagOk": true,
-      "imgExists": true
-    },
-    {
-      "asin": "B0C34WWGXP",
-      "title": "Blow Dry & Style 1000W Rotating Heated Ceramic Air Styler",
-      "priceSgd": 95.7,
+      "priceSgd": 141.93,
       "linkOk": true,
       "tagOk": true,
       "imgExists": true
@@ -83,7 +51,47 @@
     {
       "asin": "B0GG8QWYLT",
       "title": "Compact Painless At-Home IPL Hair Removal Handset for Face & Body",
-      "priceSgd": 73.99,
+      "priceSgd": 100.47,
+      "linkOk": true,
+      "tagOk": true,
+      "imgExists": true
+    },
+    {
+      "asin": "B0DZHW2NGD",
+      "title": "Cordless Power Flosser 3000 Oral Jet Washer (HX3822/11 White)",
+      "priceSgd": 95.3,
+      "linkOk": true,
+      "tagOk": true,
+      "imgExists": true
+    },
+    {
+      "asin": "B0H1QZ2LKH",
+      "title": "Wireless Red & Near-Infrared LED Light Therapy Face & Neck Mask (7+1 Modes)",
+      "priceSgd": 84.5,
+      "linkOk": true,
+      "tagOk": true,
+      "imgExists": true
+    },
+    {
+      "asin": "B0HBQFWDXK",
+      "title": "One-Step Volumiser Glow Tourmaline Ceramic Ionic Hot Air Brush (RVDR5375)",
+      "priceSgd": 83.39,
+      "linkOk": true,
+      "tagOk": true,
+      "imgExists": true
+    },
+    {
+      "asin": "B0DY83BVXY",
+      "title": "WF-20 Pulse Cordless Rechargeable Dental Water Flosser (2 Pressure Levels)",
+      "priceSgd": 71.45,
+      "linkOk": true,
+      "tagOk": true,
+      "imgExists": true
+    },
+    {
+      "asin": "B0HGY31CNT",
+      "title": "288-LED Silicone Red, Blue & Near-Infrared Light Therapy Face Mask",
+      "priceSgd": 57.63,
       "linkOk": true,
       "tagOk": true,
       "imgExists": true
@@ -91,23 +99,7 @@
     {
       "asin": "B07FSBH6XY",
       "title": "Heated Anti-Frizz Ceramic Hair Straightening Brush (BHH880)",
-      "priceSgd": 49.89,
-      "linkOk": true,
-      "tagOk": true,
-      "imgExists": true
-    },
-    {
-      "asin": "B0CNZFNH2G",
-      "title": "Cordless Pulse 3100 Rechargeable Portable Dental Water Flosser",
-      "priceSgd": 46.37,
-      "linkOk": true,
-      "tagOk": true,
-      "imgExists": true
-    },
-    {
-      "asin": "B0CBFLQF9J",
-      "title": "Sonic Waterproof Silicone Facial Cleansing Brush & Thermal Massager",
-      "priceSgd": 43.67,
+      "priceSgd": 54,
       "linkOk": true,
       "tagOk": true,
       "imgExists": true
@@ -115,7 +107,15 @@
     {
       "asin": "B08JSMR854",
       "title": "3-in-1 Waterproof Sonic Facial Cleansing & Exfoliating Brush System",
-      "priceSgd": 36.62,
+      "priceSgd": 37.37,
+      "linkOk": true,
+      "tagOk": true,
+      "imgExists": true
+    },
+    {
+      "asin": "B0GZNVY21R",
+      "title": "Waterproof Electric Silicone Facial Cleansing Brush with Heated Massage Head",
+      "priceSgd": 31.19,
       "linkOk": true,
       "tagOk": true,
       "imgExists": true
