@@ -462,48 +462,6 @@
     "inStock": true
   },
   {
-    "asin": "B07FSBH6XY",
-    "brand": "Philips Beauty",
-    "title": "Heated Anti-Frizz Ceramic Hair Straightening Brush (BHH880)",
-    "category": "Hair Tech & Styling",
-    "categorySlug": "hair-styling",
-    "priceSgd": 54,
-    "affiliateUrl": "https://www.amazon.sg/dp/B07FSBH6XY/?tag=pettechsg-22&linkCode=ogi&th=1&psc=1",
-    "imageUrl": "https://m.media-amazon.com/images/I/613YQhPkFuL._AC_SL1426_.jpg",
-    "imageFile": "b07fsbh6xy.jpg",
-    "singaporeSpecs": "ThermoProtect technology, tourmaline ceramic coating, paddle-shaped bristle layout for fast natural straight styles in 5 minutes.",
-    "rating": 4.3,
-    "reviewsCount": 3200,
-    "ecvRank": 12,
-    "pros": [
-      "Straightens and de-frizzes hair in 5 minutes just by brushing through",
-      "ThermoProtect maintains constant safe heat to prevent burnt hair smell",
-      "Triple bristle design detangles smoothly without scalding scalp",
-      "Dual heat settings (160°C and 200°C) suited for fine and coarse textures"
-    ],
-    "cons": [
-      "Does not create curls or dramatic waves (designed specifically for smooth sleek straight look)",
-      "Must be used on dry or 90% air-dried hair"
-    ],
-    "slug": "philips-beauty-heated-anti-frizz-ceramic-hair-stra",
-    "commissionRate": 0.1,
-    "isHighTicket": false,
-    "isBudgetPick": true,
-    "features": [
-      "Straightens and de-frizzes hair in 5 minutes just by brushing through",
-      "ThermoProtect maintains constant safe heat to prevent burnt hair smell",
-      "Triple bristle design detangles smoothly without scalding scalp",
-      "Dual heat settings (160°C and 200°C) suited for fine and coarse textures"
-    ],
-    "rawDescription": "Philips Beauty Heated Anti-Frizz Ceramic Hair Straightening Brush (BHH880) provides clinical-grade at-home beauty and personal care technology optimized for Singapore tropical lifestyle.",
-    "originalPriceSgd": 69,
-    "officialImageUrl": "https://m.media-amazon.com/images/I/613YQhPkFuL._AC_SL1426_.jpg",
-    "commissionPerSaleSgd": 5.4,
-    "effectiveCv": 0.085,
-    "expectedYieldPer100Clicks": 45.9,
-    "inStock": true
-  },
-  {
     "asin": "B08JSMR854",
     "brand": "TOUCHBeauty",
     "title": "3-in-1 Waterproof Sonic Facial Cleansing & Exfoliating Brush System",
@@ -544,47 +502,5 @@
     "effectiveCv": 0.085,
     "expectedYieldPer100Clicks": 31.79,
     "inStock": true
-  },
-  {
-    "asin": "B0GZNVY21R",
-    "brand": "PRITECH",
-    "title": "Waterproof Electric Silicone Facial Cleansing Brush with Heated Massage Head",
-    "category": "Skincare Tech & Oral Care",
-    "categorySlug": "skincare-tech",
-    "priceSgd": 31.19,
-    "affiliateUrl": "https://www.amazon.sg/s?k=PRITECH%20Skincare%20Tech%20%26%20Oral%20Care&tag=pettechsg-22&linkCode=ogi",
-    "imageUrl": "https://m.media-amazon.com/images/I/61GtwIDNxZL._AC_SL1500_.jpg",
-    "imageFile": "b0gznvy21r.jpg",
-    "singaporeSpecs": "5 sonic vibration speeds, ultra-soft non-porous silicone bristles, heated metal serum-absorption head, IPX7 waterproof with drying stand.",
-    "rating": 5,
-    "reviewsCount": 13,
-    "ecvRank": 14,
-    "pros": [
-      "5 adjustable sonic vibration speeds clear sunscreen, sebum, and humid-weather congestion",
-      "Heated metal massage tip warms gently to boost eye-cream and serum absorption",
-      "Hygienic odorless silicone requires zero replacement brush heads",
-      "Includes upright drying stand base to keep bathroom counters mold-free in SG humidity"
-    ],
-    "cons": [
-      "Compact palm-sized head takes slightly longer on broad forehead areas",
-      "Use level 1–2 initially if you have delicate or sensitized skin"
-    ],
-    "slug": "pritech-waterproof-silicone-facial-cleansing-brush",
-    "commissionRate": 0.1,
-    "isHighTicket": false,
-    "isBudgetPick": true,
-    "features": [
-      "5 adjustable sonic vibration speeds clear sunscreen, sebum, and humid-weather congestion",
-      "Heated metal massage tip warms gently to boost eye-cream and serum absorption",
-      "Hygienic odorless silicone requires zero replacement brush heads",
-      "Includes upright drying stand base to keep bathroom counters mold-free in SG humidity"
-    ],
-    "rawDescription": "PRITECH Waterproof Electric Silicone Facial Cleansing Brush with Heated Massage Head delivers salon-grade at-home beauty and personal care results tailored for Singapore's tropical climate and humid routines.",
-    "originalPriceSgd": 45,
-    "officialImageUrl": "https://m.media-amazon.com/images/I/61GtwIDNxZL._AC_SL1500_.jpg",
-    "commissionPerSaleSgd": 3.12,
-    "effectiveCv": 0.085,
-    "expectedYieldPer100Clicks": 26.52,
-    "inStock": false
   }
 ]
