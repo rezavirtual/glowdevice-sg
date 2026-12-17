@@ -552,7 +552,7 @@
     "category": "Skincare Tech & Oral Care",
     "categorySlug": "skincare-tech",
     "priceSgd": 31.19,
-    "affiliateUrl": "https://www.amazon.sg/s?k=PRITECH%20Skincare%20Tech%20%26%20Oral%20Care&tag=pettechsg-22&linkCode=ogi",
+    "affiliateUrl": "https://www.amazon.sg/dp/B0GZNVY21R/?tag=pettechsg-22&linkCode=ogi&th=1&psc=1",
     "imageUrl": "https://m.media-amazon.com/images/I/61GtwIDNxZL._AC_SL1500_.jpg",
     "imageFile": "b0gznvy21r.jpg",
     "singaporeSpecs": "5 sonic vibration speeds, ultra-soft non-porous silicone bristles, heated metal serum-absorption head, IPX7 waterproof with drying stand.",
@@ -585,6 +585,6 @@
     "commissionPerSaleSgd": 3.12,
     "effectiveCv": 0.085,
     "expectedYieldPer100Clicks": 26.52,
-    "inStock": false
+    "inStock": true
   }
 ]
