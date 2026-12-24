@@ -426,7 +426,7 @@
     "category": "LED Facial Devices",
     "categorySlug": "led-therapy",
     "priceSgd": 57.63,
-    "affiliateUrl": "https://www.amazon.sg/dp/B0HGY31CNT/?tag=pettechsg-22&linkCode=ogi&th=1&psc=1",
+    "affiliateUrl": "https://www.amazon.sg/s?k=COPYJOY%20LED%20Facial%20Devices&tag=pettechsg-22&linkCode=ogi",
     "imageUrl": "https://m.media-amazon.com/images/I/61nhDC8VeuL._AC_SL1254_.jpg",
     "imageFile": "b0hgy31cnt.jpg",
     "singaporeSpecs": "288 high-density LEDs covering face & jawline, flexible lightweight silicone, red + blue + near-infrared modes under S$60.",
@@ -459,7 +459,7 @@
     "commissionPerSaleSgd": 6.92,
     "effectiveCv": 0.085,
     "expectedYieldPer100Clicks": 58.82,
-    "inStock": true
+    "inStock": false
   },
   {
     "asin": "B08JSMR854",
